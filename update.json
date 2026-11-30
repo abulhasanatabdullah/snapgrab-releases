@@ -1,22 +1,22 @@
 {
-  "versionCode": 8,
-  "versionName": "0.4.1",
-  "notes": "ব্রাউজ আরো সহজ: ডাউনলোড বাটন আবার নিচে, ঠিক লোগো, Back ঠিকমতো কাজ করে।",
+  "versionCode": 9,
+  "versionName": "0.4.2",
+  "notes": "অ্যাপ অনেক ছোট (২৫ MB), পাতায় কয়েকটা ভিডিও থাকলে নামসহ তালিকা, Back চাপলে ভিডিও বন্ধ হয়।",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/abulhasanatabdullah/snapgrab-releases/releases/download/v0.4.1/SnapGrab.apk",
-      "sha256": "fa4eead3380ee41168042dfcd1839290512a7bad78aea78dfca5dc530c45d8d3",
-      "sizeBytes": 68384206
+      "url": "https://github.com/abulhasanatabdullah/snapgrab-releases/releases/download/v0.4.2/SnapGrab.apk",
+      "sha256": "92ee90dc2e1e8da369dd9fcbdbce2774c485a082dc4fa6436d2f99eb2921fc93",
+      "sizeBytes": 24551579
     },
     "armeabi-v7a": {
-      "url": "https://github.com/abulhasanatabdullah/snapgrab-releases/releases/download/v0.4.1/SnapGrab-purono-phone-32bit.apk",
-      "sha256": "94683744b7e60176a83abbe43d9201f10506a153b5f037b8d8493c4792430c25",
-      "sizeBytes": 61741064
+      "url": "https://github.com/abulhasanatabdullah/snapgrab-releases/releases/download/v0.4.2/SnapGrab-purono-phone-32bit.apk",
+      "sha256": "52a69c5302a4420036a9f5a0e83c2b2cf889bad367ba3ed7872f7d9c72b1e37f",
+      "sizeBytes": 22910185
     },
     "x86_64": {
-      "url": "https://github.com/abulhasanatabdullah/snapgrab-releases/releases/download/v0.4.1/SnapGrab-emulator-x86_64.apk",
-      "sha256": "c47ecb1a60d8c1e22bd078bbdde4436a6061c41a489996c89d720901c03d7d6a",
-      "sizeBytes": 71382905
+      "url": "https://github.com/abulhasanatabdullah/snapgrab-releases/releases/download/v0.4.2/SnapGrab-emulator-x86_64.apk",
+      "sha256": "60a575f782684400f9494c327a5f5e265ebcb036709f5caca399aeacf9efd2f7",
+      "sizeBytes": 24451050
     }
   }
 }
